@@ -52,7 +52,7 @@ loadstring(game:HttpGet('https://gist.githubusercontent.com/nandafjng/3bfcba477c
 ```
 
 ### Method 2: Manual Installation
-1. Download `main.lua` from the repository
+1. Download `script.lua` from the repository
 2. Copy the contents
 3. Paste into your executor
 4. Execute the script
